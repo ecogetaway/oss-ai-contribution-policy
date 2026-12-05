@@ -17,7 +17,7 @@ _Built with AI-assisted drafting and research; every factual claim is independen
 | Priority | Action |
 | --- | --- |
 | **1. Primary** | [Copy a YAML example](spec/examples/) into your repo root as `ai-contribution-policy.yml` — walkthrough in [ADOPTION.md](ADOPTION.md) |
-| **2. Secondary** | Read the [policy catalogue](policy-catalogue/) (21 verified entries) before debating theory |
+| **2. Secondary** | Read the [policy catalogue](policy-catalogue/) (22 verified entries) before debating theory |
 | **3. Then** | [Add a catalogue entry](policy-catalogue/TEMPLATE.md) (~15 min) or open `schema-feedback` / `pilot` issues |
 
 Please do **not** ask people to star the repo. The useful signal is a copied YAML, a catalogue PR, or a schema critique.
@@ -85,7 +85,7 @@ A specification for how a good-faith contributor complies: disclose role, attest
 ### 3. The evidence base
 A growing catalogue of existing per-project policies ([`policy-catalogue/`](policy-catalogue/)) and deep case studies of real collisions ([`case-studies/`](case-studies/)) — so the schema encodes what projects actually need, not what sounds plausible.
 
-**Today:** 21 catalogued entries (every entry verified against its primary source on the capture date). Expanding the catalogue via good-first-issues is the fastest way to help.
+**Today:** 22 catalogued entries (every entry verified against its primary source on the capture date). Expanding the catalogue via good-first-issues is the fastest way to help.
 
 | Project | Stance | Distinctive feature |
 | --- | --- | --- |

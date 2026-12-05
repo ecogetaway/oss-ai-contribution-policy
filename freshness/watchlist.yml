@@ -21,6 +21,13 @@ sources:
     verified: 2026-09-25
     anchors: [{url: "https://asahilinux.org/llm-policy/", text: "we broadly forbid the use of generative AI tooling for material contributions"}]
 
+  - id: bentobox
+    verified: 2026-12-05
+    github:
+      - {repo: BentoBoxWorld/.github, path: AI_POLICY.md}
+      - {repo: BentoBoxWorld/.github, path: CONTRIBUTING.md}
+    anchors: [{url: "https://raw.githubusercontent.com/BentoBoxWorld/.github/master/AI_POLICY.md", text: "Anyone contributing to BentoBox can use AI tools. There is no restriction or limitation."}]
+
   - id: bevy
     verified: 2026-11-19
     github: [{repo: bevyengine/bevy-website, path: content/learn/contribute/policies/ai.md}]
