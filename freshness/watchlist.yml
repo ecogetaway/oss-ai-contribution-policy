@@ -36,9 +36,13 @@ sources:
       - {url: "https://raw.githubusercontent.com/bevyengine/bevy-website/main/content/learn/contribute/policies/ai.md", text: "Any use of AI to contribute to Bevy must be disclosed"}
 
   - id: curl
-    verified: 2026-09-25
-    github: [{repo: curl/curl, path: docs/CONTRIBUTE.md}]
-    anchors: [{url: "https://raw.githubusercontent.com/curl/curl/master/docs/CONTRIBUTE.md", text: "We can accept code written with the help of AI"}]
+    verified: 2026-12-06
+    github:
+      - {repo: curl/curl, path: docs/CONTRIBUTE.md}
+      - {repo: curl/curl, path: docs/BUG-BOUNTY.md}
+    anchors:
+      - {url: "https://raw.githubusercontent.com/curl/curl/master/docs/CONTRIBUTE.md", text: "We can accept code written with the help of AI"}
+      - {url: "https://raw.githubusercontent.com/curl/curl/master/docs/CONTRIBUTE.md", text: "We ban users immediately who submit made up fake reports"}
 
   - id: fedora
     verified: 2026-12-06
@@ -60,11 +64,14 @@ sources:
     anchors: [{url: "https://raw.githubusercontent.com/ghostty-org/ghostty/main/AI_POLICY.md", text: "All AI usage in any form must be disclosed"}]
 
   - id: godot
-    verified: 2026-10-19
+    verified: 2026-12-06
     github:
+      - {repo: godotengine/godot-contributing-docs, path: development/contribution_rules.rst}
       - {repo: godotengine/godot, path: CONTRIBUTING.md}
       - {repo: godotengine/godot-website, path: collections/_article/contribution-policy-2026.md}
-    anchors: [{url: "https://godotengine.org/article/contribution-policy-2026/", text: "No autonomous AI agent use or vibe coding"}]
+    anchors:
+      - {url: "https://contributing.godotengine.org/en/latest/development/contribution_rules.html", text: "Do not allow an AI agent to submit PRs on your behalf"}
+      - {url: "https://godotengine.org/article/contribution-policy-2026/", text: "No autonomous AI agent use or vibe coding"}
 
   - id: home-assistant
     verified: 2026-10-21
@@ -76,8 +83,9 @@ sources:
       - {url: "https://raw.githubusercontent.com/home-assistant/core/dev/AI_POLICY.md", text: "We do not allow autonomous agents to be used for contributing to our projects"}
 
   - id: kubernetes
-    verified: 2026-09-25
-    anchors: [{url: "https://www.kubernetes.dev/docs/guide/pull-requests/", text: "Using AI tools to help write your PR is acceptable"}]
+    verified: 2026-12-06
+    github: [{repo: kubernetes/community, path: contributors/guide/contributing.md}]
+    anchors: [{url: "https://www.kubernetes.dev/docs/guide/contributing/", text: "Using AI tools to help write your pull request or issue is acceptable"}]
 
   - id: llama-cpp
     verified: 2026-12-06

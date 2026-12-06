@@ -14,9 +14,9 @@ Why this matters: schema v0.2 keeps only the fields this catalogue proves projec
 | --- | --- | --- |
 | [Ghostty](ghostty.md) | disclosed-allowed | Vouch system for first-timers; public denouncement list; media prohibited |
 | [LLVM](llvm.md) | disclosed-allowed; PR descriptions human-written only (since 2026-12-04) | `Assisted-by:` trailer; autonomous agents banned; good-first-issue carve-out; since 2026-12-04 other AI-assisted text (issues, comments, RFCs) must be labelled and kept separate, with translation and proofreading exempt |
-| [curl](curl.md) | disclosed-allowed | Separate, stricter rules for security reports; bug bounty ended Jan 2026 |
-| [Godot](godot.md) | restricted; autonomous agents prohibited | 2026-06-30 announcement: menial AI help only, disclosed; no substantial AI-generated code; auto-ban for autonomous agents |
-| [Kubernetes](kubernetes.md) | disclosed-allowed (per-asset split) | AI-assisted PRs allowed, AI-generated commit messages banned; explicitly bans the commit-trailer disclosure pattern Fedora recommends |
+| [curl](curl.md) | unrestricted for code; disclosed-allowed for security reports | Problems found with AI must be disclosed and verified, and fabricated reports bring an immediate ban; no disclosure rule for pull requests; machine translation welcomed; bug bounty ended Jan 2026 |
+| [Godot](godot.md) | restricted; autonomous agents prohibited | Adopted 2026-08-26 (announced 2026-06-30): AI may not author code beyond completion; no AI text in human communication and no AI user-facing media; machine translation allowed; disclose in the PR description |
+| [Kubernetes](kubernetes.md) | disclosed-allowed (per-asset split) | AI-assisted PRs and (since 2026-12-03) issues allowed with disclosure; AI-generated commit messages banned; replies to reviewers must not rely solely on AI; explicitly bans the commit-trailer disclosure pattern Fedora recommends |
 | [Fedora](fedora.md) | disclosed-allowed | Restricts AI from governance decision-making (Council-approved 2025-10-22). *Corrected 2026-09-25:* the translation encouragement was in the proposal only; the adopted policy (v1.0) exempts grammar and clarity help from disclosure |
 | [NetBSD](netbsd.md) | prohibited-unless-escalated | LLM output "presumed tainted"; exception via written core approval |
 | [QEMU](qemu.md) | prohibited | Ban derived from DCO/copyright provenance, not quality |
