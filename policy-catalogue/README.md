@@ -13,18 +13,18 @@ Why this matters: schema v0.2 keeps only the fields this catalogue proves projec
 | Project | Stance (code) | Distinctive feature |
 | --- | --- | --- |
 | [Ghostty](ghostty.md) | disclosed-allowed | Vouch system for first-timers; public denouncement list; media prohibited |
-| [LLVM](llvm.md) | disclosed-allowed | `Assisted-by:` trailer; autonomous agents banned; good-first-issue carve-out |
+| [LLVM](llvm.md) | disclosed-allowed; PR descriptions human-written only (since 2026-12-04) | `Assisted-by:` trailer; autonomous agents banned; good-first-issue carve-out; since 2026-12-04 other AI-assisted text (issues, comments, RFCs) must be labelled and kept separate, with translation and proofreading exempt |
 | [curl](curl.md) | disclosed-allowed | Separate, stricter rules for security reports; bug bounty ended Jan 2026 |
 | [Godot](godot.md) | restricted; autonomous agents prohibited | 2026-06-30 announcement: menial AI help only, disclosed; no substantial AI-generated code; auto-ban for autonomous agents |
 | [Kubernetes](kubernetes.md) | disclosed-allowed (per-asset split) | AI-assisted PRs allowed, AI-generated commit messages banned; explicitly bans the commit-trailer disclosure pattern Fedora recommends |
 | [Fedora](fedora.md) | disclosed-allowed | Restricts AI from governance decision-making (Council-approved 2025-10-22). *Corrected 2026-09-25:* the translation encouragement was in the proposal only; the adopted policy (v1.0) exempts grammar and clarity help from disclosure |
 | [NetBSD](netbsd.md) | prohibited-unless-escalated | LLM output "presumed tainted"; exception via written core approval |
 | [QEMU](qemu.md) | prohibited | Ban derived from DCO/copyright provenance, not quality |
-| [servo](servo.md) | prohibited | Four argued rationales; covers issues and comments; explicit revisit clause |
+| [servo](servo.md) | prohibited, with exceptions (since 2026-11-18) | Four argued rationales; covers issues and comments; explicit revisit clause; since 2026-11-18 allows minimized test cases, literal translation of your own comment, and private AI review with nothing posted |
 | [Gentoo](gentoo.md) | prohibited | Council-voted (2024-04-14); carve-out for packaging AI software |
 | [tldraw](tldraw.md) | closed to external PRs | Total pathway closure, AI-pressure-driven, framed as temporary |
 | [Rust](rust.md) | adopted 2026-08-05 — ban on creation, experimental tier with disclosure | Now covers six rust-lang repositories (re-verified 2026-09-25); `llm-assisted` label; first quantitative circuit-breaker enforcement rule in the catalogue |
-| [llama.cpp](llama-cpp.md) | disclosed-allowed | First loosening in the catalogue (ban → allow, 2026-07-22, rationale: model quality); prohibits AI for PR descriptions, commit messages and all reviewer/issue communication; instructs autonomous agents to remove the project from their own target list |
+| [llama.cpp](llama-cpp.md) | disclosed-allowed | Two loosenings: AI-generated code allowed (2026-07-22, rationale: model quality); since 2026-11-28 agent-written PR descriptions, issues and comments allowed if they end with a `_Written with <assistant>_` footer; `Assisted-by:` trailer, never `Co-authored-by:`; instructs autonomous agents to remove the project from their own target list |
 | [Home Assistant](home-assistant.md) | disclosed-allowed; autonomous agents prohibited | First policy to disclose the **project's own** AI use (BentoBox, added 2026-12-05, also does); bypassing the issue or PR template is the observable proxy for autonomy; org-level, inherited by member repositories |
 | [Mesa](mesa.md) | disclosed-allowed; autonomous agents prohibited; since 2026-09-02 no AI-generated comments or commit messages | Only graduated disclosure vocabulary in the catalogue — `Assisted-by: LLM` vs `Generated-by: LLM`, required since 2026-10-22, and naming the model is now forbidden — while banning `Co-authored-by:` for tools; third project to legislate on commit trailers, and incompatible with both Fedora and Kubernetes |
 | [OpenStreetMap](openstreetmap.md) | disclosed-allowed in effect, disclosure never requested | The only permissive policy that asks for no disclosure at all: it enforces on the **absence of understanding** rather than the presence of AI — verification-over-detection, arrived at independently |
