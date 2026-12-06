@@ -4,11 +4,15 @@ This repository defines a **draft** machine-readable shape — **`ai-contributio
 
 # OSS AI-Contribution Policy
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24895638.svg)](https://doi.org/10.5281/zenodo.24895638)
+
 **Provenance.** Part of the **OSS Infrastructure Initiative** (Sanjay C.). Full portfolio under [Companion Projects](#companion-projects).
 
 **Overview and related work:** the [AI contribution policy workstream page](https://oss-infrastructure-initiative.netlify.app/ai-contribution-policy) on the OSS Infrastructure Initiative site, alongside the [other workstreams](https://oss-infrastructure-initiative.netlify.app/). How the research is done: [method and evidence rules](https://ecogetaway.github.io/method.html).
 
 _Status: early-stage — schema v0.1 drafted, **22** verified catalogue entries, first case study complete. See [FAQ](FAQ.md)._
+
+**How to cite:** use GitHub's "Cite this repository" button, or cite the archived release on Zenodo: [doi:10.5281/zenodo.24895638](https://doi.org/10.5281/zenodo.24895638) (all versions; v0.1.0 is [doi:10.5281/zenodo.24895639](https://doi.org/10.5281/zenodo.24895639)).
 
 _Built with AI-assisted drafting and research; every factual claim is independently verified against primary sources before publication._
 
