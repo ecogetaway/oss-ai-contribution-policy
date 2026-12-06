@@ -3,6 +3,9 @@
 - **Project:** [llvm/llvm-project](https://github.com/llvm/llvm-project)
 - **Policy location:** [llvm/docs/AIToolPolicy.md](https://github.com/llvm/llvm-project/blob/main/llvm/docs/AIToolPolicy.md)
 - **Captured on:** 2026-07-11 · **re-verified:** 2026-12-06 (pinned to [`cefe2d8`](https://github.com/llvm/llvm-project/blob/cefe2d8b1ad6ea7fcc13a57c492d1ce21070399a/llvm/docs/AIToolPolicy.md))
+- **Compared with other projects:** [AI contribution policies compared](https://oss-infrastructure-initiative.netlify.app/ai-contribution-policies-compared)
+
+**In one sentence:** Any tool may be used with a human in the loop, and substantial tool-generated content should be labelled (an `Assisted-by:` trailer is suggested), but pull request descriptions must be written by a person, other AI-assisted text must be labelled, agents may not act without approval, and AI must not be used on good first issues.
 
 > **Update, 2026-12-06 (re-verified at source).** On 2026-12-04 LLVM added a summary and a "Policy for textual communication" ([llvm/llvm-project#243459](https://github.com/llvm/llvm-project/pull/243459)): pull request descriptions must be fully human-written; other substantially AI-assisted text (issues, comments, RFCs, Discourse threads) must be clearly labelled and kept separate from human-written text; and in RFCs it must be non-essential. Translation and proofreading do not count as substantially AI-assisted, and code comments and documentation are outside "textual communication". An earlier edit on 2026-11-26 ([#245962](https://github.com/llvm/llvm-project/pull/245962)) replaced "LLM" with "AI" throughout. The code-contribution rules, the agent ban and the good-first-issue rule are unchanged.
 
