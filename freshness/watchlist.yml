@@ -146,3 +146,12 @@ sources:
     verified: 2026-09-25
     github: [{repo: ziglang/www.ziglang.org, path: content/en-US/code-of-conduct.smd}]
     anchors: [{url: "https://ziglang.org/code-of-conduct/", text: "No LLMs for translation"}]
+
+  - id: zulip
+    verified: 2026-12-13
+    github:
+      - {repo: zulip/zulip, path: CONTRIBUTING.md}
+      - {repo: zulip/zulip, path: .github/pull_request_template.md}
+    anchors:
+      - {url: "https://raw.githubusercontent.com/zulip/zulip/main/CONTRIBUTING.md", text: "You can use any tools that help you understand the Zulip codebase"}
+      - {url: "https://raw.githubusercontent.com/zulip/zulip/main/CONTRIBUTING.md", text: "PRs that appear to violate this guideline will be closed without review"}
