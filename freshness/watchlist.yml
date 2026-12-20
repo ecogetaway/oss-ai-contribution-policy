@@ -97,6 +97,15 @@ sources:
       - {url: "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/.github/pull_request_template.md", text: "AI usage disclosure"}
       - {url: "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/AGENTS.md", text: "end with a footer naming the agent"}
 
+  - id: linux-kernel
+    verified: 2026-12-20
+    github:
+      - {repo: torvalds/linux, path: Documentation/process/coding-assistants.rst}
+      - {repo: torvalds/linux, path: Documentation/process/generated-content.rst}
+    anchors:
+      - {url: "https://raw.githubusercontent.com/torvalds/linux/master/Documentation/process/coding-assistants.rst", text: "AI agents MUST NOT add Signed-off-by tags"}
+      - {url: "https://raw.githubusercontent.com/torvalds/linux/master/Documentation/process/generated-content.rst", text: "be transparent about the origin of"}
+
   - id: llvm
     verified: 2026-12-06
     github: [{repo: llvm/llvm-project, path: llvm/docs/AIToolPolicy.md}]
