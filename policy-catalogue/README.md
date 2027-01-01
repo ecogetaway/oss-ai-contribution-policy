@@ -8,7 +8,7 @@ Why this matters: schema v0.2 keeps only the fields this catalogue proves projec
 
 **The first 21 in one table** (stance, disclosure rule, verification date, sources): [AI contribution policies compared](https://oss-infrastructure-initiative.netlify.app/ai-contribution-policies-compared).
 
-## Current entries (22 of 60+)
+## Current entries (23 of 60+)
 
 | Project | Stance (code) | Distinctive feature |
 | --- | --- | --- |
@@ -33,8 +33,9 @@ Why this matters: schema v0.2 keeps only the fields this catalogue proves projec
 | [Zig](zig.md) | prohibited, including paraphrase | Strictest in the catalogue and the only one reaching upstream of the artifact — bans LLM brainstorming and discussion of LLM services; bans LLM **translation** where three other adopted policies (Bevy, Home Assistant, Rust) permit it (corrected 2026-09-25) |
 | [Asahi Linux](asahi-linux.md) | prohibited (policy rewritten and moved to asahilinux.org/llm-policy; re-verified 2026-09-25) | The only stance **derived from a pre-existing rule** rather than written fresh: its existing ban on leaked Apple material is extended to model output; one warning then permanent ban; first to cite environmental cost |
 | [BentoBox](bentobox.md) | unrestricted (code); translations from native speakers only | Most permissive entry: no restriction on AI use and disclosure optional, because maintainers assume AI use; only policy in the catalogue that accepts translation PRs from native speakers alone; names the maintainers' own AI tools |
+| [Linux kernel](linux-kernel.md) | disclosed-allowed | Only policy written partly *for the AI tools themselves* (a mandatory nine-step bug-fixing procedure for assistants); AI agents forbidden from adding Signed-off-by; tried an `Assisted-by` tag, then removed it in October 2026 in favour of free-form disclosure in cover letters |
 
-All 22 entries record adopted policies (Rust's was a proposal when first captured and was adopted on 2026-08-05). All sources were checked for changes on 2026-09-25; Asahi Linux, Bevy, Mesa and Rust had changed, and their entries carry a dated update note. Fedora's entry was captured from the proposal; its update note records how the adopted text differs.
+All 23 entries record adopted policies (Rust's was a proposal when first captured and was adopted on 2026-08-05). All sources were checked for changes on 2026-09-25; Asahi Linux, Bevy, Mesa and Rust had changed, and their entries carry a dated update note. Fedora's entry was captured from the proposal; its update note records how the adopted text differs.
 
 Every entry verified against the linked primary source on its capture date.
 
