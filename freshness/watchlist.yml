@@ -125,6 +125,13 @@ sources:
     verified: 2026-09-25
     anchors: [{url: "https://www.netbsd.org/developers/commit-guidelines.html", text: "presumed to be tainted code"}]
 
+  - id: nixpkgs
+    verified: 2026-12-20
+    github: [{repo: NixOS/nixpkgs, path: CONTRIBUTING.md}]
+    anchors:
+      - {url: "https://raw.githubusercontent.com/NixOS/nixpkgs/master/CONTRIBUTING.md", text: "vibe coding without review is not permitted"}
+      - {url: "https://raw.githubusercontent.com/NixOS/nixpkgs/master/CONTRIBUTING.md", text: "including at least the tool name and the primary model name and version"}
+
   - id: openstreetmap
     verified: 2026-10-12
     github: [{repo: openstreetmap/openstreetmap-website, path: CONTRIBUTING.md}]

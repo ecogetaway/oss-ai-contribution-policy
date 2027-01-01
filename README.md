@@ -10,7 +10,7 @@ This repository defines a **draft** machine-readable shape — **`ai-contributio
 
 **Overview and related work:** the [AI contribution policy workstream page](https://oss-infrastructure-initiative.netlify.app/ai-contribution-policy) on the OSS Infrastructure Initiative site, alongside the [other workstreams](https://oss-infrastructure-initiative.netlify.app/). How the research is done: [method and evidence rules](https://ecogetaway.github.io/method.html).
 
-_Status: early-stage — schema v0.1 drafted, **22** verified catalogue entries, first case study complete. See [FAQ](FAQ.md)._
+_Status: early-stage — schema v0.1 drafted, **23** verified catalogue entries, first case study complete. See [FAQ](FAQ.md)._
 
 **How to cite:** use GitHub's "Cite this repository" button, or cite the archived release on Zenodo: [doi:10.5281/zenodo.24895638](https://doi.org/10.5281/zenodo.24895638) (all versions; v0.1.0 is [doi:10.5281/zenodo.24895639](https://doi.org/10.5281/zenodo.24895639)).
 
@@ -21,7 +21,7 @@ _Built with AI-assisted drafting and research; every factual claim is independen
 | Priority | Action |
 | --- | --- |
 | **1. Primary** | [Copy a YAML example](spec/examples/) into your repo root as `ai-contribution-policy.yml` — walkthrough in [ADOPTION.md](ADOPTION.md) |
-| **2. Secondary** | Read the [policy catalogue](policy-catalogue/) (22 verified entries) before debating theory |
+| **2. Secondary** | Read the [policy catalogue](policy-catalogue/) (23 verified entries) before debating theory |
 | **3. Then** | [Add a catalogue entry](policy-catalogue/TEMPLATE.md) (~15 min) or open `schema-feedback` / `pilot` issues |
 
 Please do **not** ask people to star the repo. The useful signal is a copied YAML, a catalogue PR, or a schema critique.
@@ -89,7 +89,7 @@ A specification for how a good-faith contributor complies: disclose role, attest
 ### 3. The evidence base
 A growing catalogue of existing per-project policies ([`policy-catalogue/`](policy-catalogue/)) and deep case studies of real collisions ([`case-studies/`](case-studies/)) — so the schema encodes what projects actually need, not what sounds plausible.
 
-**Today:** 22 catalogued entries (every entry verified against its primary source on the capture date). Expanding the catalogue via good-first-issues is the fastest way to help.
+**Today:** 23 catalogued entries (every entry verified against its primary source on the capture date). Expanding the catalogue via good-first-issues is the fastest way to help.
 
 | Project | Stance | Distinctive feature |
 | --- | --- | --- |
