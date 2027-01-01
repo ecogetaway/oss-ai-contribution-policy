@@ -1,7 +1,7 @@
 # nodejs/node — AI-contribution policy (catalogue entry)
 
 - **Project:** [nodejs/node](https://github.com/nodejs/node)
-- **Policy location:** [doc/contributing/ai-guidelines.md](https://github.com/nodejs/node/blob/main/doc/contributing/ai-guidelines.md) (referenced from [CONTRIBUTING.md](https://github.com/nodejs/node/blob/main/CONTRIBUTING.md#ai-use-policy-and-guidelines) and [AGENTS.md](https://github.com/nodejs/node/blob/main/AGENTS.md); AGENTS.md adds agent-specific rules)
+- **Policy location:** [doc/contributing/ai-guidelines.md](https://github.com/nodejs/node/blob/4215cc35e25c44f9f4fea5a4541afc862db7ef0a/doc/contributing/ai-guidelines.md) (referenced from [CONTRIBUTING.md](https://github.com/nodejs/node/blob/4215cc35e25c44f9f4fea5a4541afc862db7ef0a/CONTRIBUTING.md#ai-use-policy-and-guidelines) and [AGENTS.md](https://github.com/nodejs/node/blob/33204a0e3e6205ed9946e14d9e5712a88c95db8a/AGENTS.md); AGENTS.md adds agent-specific rules)
 - **Captured on:** 2026-12-31
 
 ## Policy substance (mapped to schema fields)

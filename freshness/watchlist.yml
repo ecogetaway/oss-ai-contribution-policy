@@ -116,6 +116,16 @@ sources:
     verified: 2026-09-25
     anchors: [{url: "https://www.netbsd.org/developers/commit-guidelines.html", text: "presumed to be tainted code"}]
 
+
+  - id: nodejs
+    verified: 2026-12-31
+    github:
+      - {repo: nodejs/node, path: doc/contributing/ai-guidelines.md}
+      - {repo: nodejs/node, path: AGENTS.md}
+      - {repo: nodejs/node, path: CONTRIBUTING.md}
+    anchors:
+      - {url: "https://raw.githubusercontent.com/nodejs/node/main/doc/contributing/ai-guidelines.md", text: "The Node.js project does not prohibit the use of AI tools in contributions"}
+      - {url: "https://raw.githubusercontent.com/nodejs/node/main/AGENTS.md", text: "Pull requests must not be opened by automated tooling"}
   - id: openstreetmap
     verified: 2026-10-12
     github: [{repo: openstreetmap/openstreetmap-website, path: CONTRIBUTING.md}]
